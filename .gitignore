@@ -1,0 +1,6 @@
+node_modules/
+dist/
+build/
+coverage/
+estado-925.json
+.DS_Store
