@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="340" viewBox="0 0 1240 340">
+<rect width="1240" height="340" fill="#274435"/>
+<text x="30" y="40" font-family="Georgia, serif" font-size="24" fill="#f4f1e4">ARA 925 · Educação do Futuro</text>
+<text x="30" y="64" font-family="Georgia, serif" font-size="14" fill="#cfd8c8">Currículo como DAG de pré-requisitos — barra = domínio (BKT simplificado, modelo de brinquedo)</text>
+<line x1="148.0" y1="122.0" x2="180.0" y2="122.0" stroke="#e8e3c8" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.75"/>
+<line x1="148.0" y1="214.0" x2="180.0" y2="214.0" stroke="#e8e3c8" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.75"/>
+<line x1="148.0" y1="122.0" x2="180.0" y2="214.0" stroke="#e8e3c8" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.75"/>
+<line x1="298.0" y1="122.0" x2="330.0" y2="122.0" stroke="#e8e3c8" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.75"/>
+<line x1="298.0" y1="122.0" x2="330.0" y2="214.0" stroke="#e8e3c8" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.75"/>
+<line x1="448.0" y1="214.0" x2="480.0" y2="122.0" stroke="#e8e3c8" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.75"/>
+<line x1="448.0" y1="122.0" x2="480.0" y2="122.0" stroke="#e8e3c8" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.75"/>
+<line x1="298.0" y1="214.0" x2="480.0" y2="214.0" stroke="#e8e3c8" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.75"/>
+<line x1="448.0" y1="214.0" x2="480.0" y2="214.0" stroke="#e8e3c8" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.75"/>
+<line x1="598.0" y1="122.0" x2="630.0" y2="122.0" stroke="#e8e3c8" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.75"/>
+<line x1="748.0" y1="122.0" x2="780.0" y2="122.0" stroke="#e8e3c8" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.75"/>
+<line x1="898.0" y1="122.0" x2="930.0" y2="122.0" stroke="#e8e3c8" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.75"/>
+<line x1="748.0" y1="122.0" x2="930.0" y2="122.0" stroke="#e8e3c8" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.75"/>
+<line x1="1048.0" y1="122.0" x2="1080.0" y2="122.0" stroke="#e8e3c8" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.75"/>
+<line x1="448.0" y1="122.0" x2="1080.0" y2="122.0" stroke="#e8e3c8" stroke-width="1.6" stroke-dasharray="4 3" opacity="0.75"/>
+<rect x="30" y="96" width="118" height="54" rx="7" fill="#1d3327" stroke="#ffd75e" stroke-width="1.8"/>
+<text x="39" y="116" font-family="Georgia, serif" font-size="13" fill="#ffd75e">contar</text>
+<rect x="39" y="124" width="100" height="9" fill="#3a5a47"/>
+<rect x="39" y="124" width="97.6" height="9" fill="#ffd75e"/>
+<line x1="109.0" y1="122" x2="109.0" y2="135" stroke="#f4f1e4" stroke-width="1.4"/>
+<text x="39" y="146" font-family="monospace" font-size="10.5" fill="#cfd8c8">97,6% ★</text>
+<rect x="30" y="188" width="118" height="54" rx="7" fill="#1d3327" stroke="#f4f1e4" stroke-width="1.8"/>
+<text x="39" y="208" font-family="Georgia, serif" font-size="13" fill="#f4f1e4">formas</text>
+<rect x="39" y="216" width="100" height="9" fill="#3a5a47"/>
+<rect x="39" y="216" width="73.3" height="9" fill="#8fd0a0"/>
+<line x1="109.0" y1="214" x2="109.0" y2="227" stroke="#f4f1e4" stroke-width="1.4"/>
+<text x="39" y="238" font-family="monospace" font-size="10.5" fill="#cfd8c8">73,3%</text>
+<rect x="180" y="96" width="118" height="54" rx="7" fill="#1d3327" stroke="#ffd75e" stroke-width="1.8"/>
+<text x="189" y="116" font-family="Georgia, serif" font-size="13" fill="#ffd75e">somar</text>
+<rect x="189" y="124" width="100" height="9" fill="#3a5a47"/>
+<rect x="189" y="124" width="88.9" height="9" fill="#ffd75e"/>
+<line x1="259.0" y1="122" x2="259.0" y2="135" stroke="#f4f1e4" stroke-width="1.4"/>
+<text x="189" y="146" font-family="monospace" font-size="10.5" fill="#cfd8c8">88,9% ★</text>
+<rect x="180" y="188" width="118" height="54" rx="7" fill="#1d3327" stroke="#f4f1e4" stroke-width="1.8"/>
+<text x="189" y="208" font-family="Georgia, serif" font-size="13" fill="#f4f1e4">medidas</text>
+<rect x="189" y="216" width="100" height="9" fill="#3a5a47"/>
+<rect x="189" y="216" width="55.4" height="9" fill="#8fd0a0"/>
+<line x1="259.0" y1="214" x2="259.0" y2="227" stroke="#f4f1e4" stroke-width="1.4"/>
+<text x="189" y="238" font-family="monospace" font-size="10.5" fill="#cfd8c8">55,4%</text>
+<rect x="330" y="96" width="118" height="54" rx="7" fill="#1d3327" stroke="#ffd75e" stroke-width="1.8"/>
+<text x="339" y="116" font-family="Georgia, serif" font-size="13" fill="#ffd75e">subtrair</text>
+<rect x="339" y="124" width="100" height="9" fill="#3a5a47"/>
+<rect x="339" y="124" width="87.9" height="9" fill="#ffd75e"/>
+<line x1="409.0" y1="122" x2="409.0" y2="135" stroke="#f4f1e4" stroke-width="1.4"/>
+<text x="339" y="146" font-family="monospace" font-size="10.5" fill="#cfd8c8">87,9% ★</text>
+<rect x="330" y="188" width="118" height="54" rx="7" fill="#1d3327" stroke="#f4f1e4" stroke-width="1.8"/>
+<text x="339" y="208" font-family="Georgia, serif" font-size="13" fill="#f4f1e4">multiplicar</text>
+<rect x="339" y="216" width="100" height="9" fill="#3a5a47"/>
+<rect x="339" y="216" width="64.4" height="9" fill="#8fd0a0"/>
+<line x1="409.0" y1="214" x2="409.0" y2="227" stroke="#f4f1e4" stroke-width="1.4"/>
+<text x="339" y="238" font-family="monospace" font-size="10.5" fill="#cfd8c8">64,4%</text>
+<rect x="480" y="96" width="118" height="54" rx="7" fill="#1d3327" stroke="#9db3a4" stroke-width="1.8"/>
+<text x="489" y="116" font-family="Georgia, serif" font-size="13" fill="#9db3a4">dividir</text>
+<rect x="489" y="124" width="100" height="9" fill="#3a5a47"/>
+<rect x="489" y="124" width="15.0" height="9" fill="#8fd0a0"/>
+<line x1="559.0" y1="122" x2="559.0" y2="135" stroke="#f4f1e4" stroke-width="1.4"/>
+<text x="489" y="146" font-family="monospace" font-size="10.5" fill="#cfd8c8">15,0%</text>
+<rect x="480" y="188" width="118" height="54" rx="7" fill="#1d3327" stroke="#9db3a4" stroke-width="1.8"/>
+<text x="489" y="208" font-family="Georgia, serif" font-size="13" fill="#9db3a4">area</text>
+<rect x="489" y="216" width="100" height="9" fill="#3a5a47"/>
+<rect x="489" y="216" width="15.0" height="9" fill="#8fd0a0"/>
+<line x1="559.0" y1="214" x2="559.0" y2="227" stroke="#f4f1e4" stroke-width="1.4"/>
+<text x="489" y="238" font-family="monospace" font-size="10.5" fill="#cfd8c8">15,0%</text>
+<rect x="630" y="96" width="118" height="54" rx="7" fill="#1d3327" stroke="#9db3a4" stroke-width="1.8"/>
+<text x="639" y="116" font-family="Georgia, serif" font-size="13" fill="#9db3a4">fracoes</text>
+<rect x="639" y="124" width="100" height="9" fill="#3a5a47"/>
+<rect x="639" y="124" width="15.0" height="9" fill="#8fd0a0"/>
+<line x1="709.0" y1="122" x2="709.0" y2="135" stroke="#f4f1e4" stroke-width="1.4"/>
+<text x="639" y="146" font-family="monospace" font-size="10.5" fill="#cfd8c8">15,0%</text>
+<rect x="780" y="96" width="118" height="54" rx="7" fill="#1d3327" stroke="#9db3a4" stroke-width="1.8"/>
+<text x="789" y="116" font-family="Georgia, serif" font-size="13" fill="#9db3a4">decimais</text>
+<rect x="789" y="124" width="100" height="9" fill="#3a5a47"/>
+<rect x="789" y="124" width="15.0" height="9" fill="#8fd0a0"/>
+<line x1="859.0" y1="122" x2="859.0" y2="135" stroke="#f4f1e4" stroke-width="1.4"/>
+<text x="789" y="146" font-family="monospace" font-size="10.5" fill="#cfd8c8">15,0%</text>
+<rect x="930" y="96" width="118" height="54" rx="7" fill="#1d3327" stroke="#9db3a4" stroke-width="1.8"/>
+<text x="939" y="116" font-family="Georgia, serif" font-size="13" fill="#9db3a4">porcentagem</text>
+<rect x="939" y="124" width="100" height="9" fill="#3a5a47"/>
+<rect x="939" y="124" width="15.0" height="9" fill="#8fd0a0"/>
+<line x1="1009.0" y1="122" x2="1009.0" y2="135" stroke="#f4f1e4" stroke-width="1.4"/>
+<text x="939" y="146" font-family="monospace" font-size="10.5" fill="#cfd8c8">15,0%</text>
+<rect x="1080" y="96" width="118" height="54" rx="7" fill="#1d3327" stroke="#9db3a4" stroke-width="1.8"/>
+<text x="1089" y="116" font-family="Georgia, serif" font-size="13" fill="#9db3a4">equacoes</text>
+<rect x="1089" y="124" width="100" height="9" fill="#3a5a47"/>
+<rect x="1089" y="124" width="15.0" height="9" fill="#8fd0a0"/>
+<line x1="1159.0" y1="122" x2="1159.0" y2="135" stroke="#f4f1e4" stroke-width="1.4"/>
+<text x="1089" y="146" font-family="monospace" font-size="10.5" fill="#cfd8c8">15,0%</text>
+<text x="30" y="324" font-family="Georgia, serif" font-size="13.5" fill="#f4f1e4">Próxima lição: medidas (55,4%) · ★ dominada (&gt;= 85,0%) · traço branco = limiar de desbloqueio (70,0%) · dados sintéticos</text>
+</svg>
